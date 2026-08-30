@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F1E77F5B2FEC6D205A9CDBB /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D00317BA9A8FF5498598D203 /* Media.xcassets */; };
+		1EBCA232C17715E01126BCBA /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E648E3ABB6EC127DE3C4EC /* SummaryView.swift */; };
+		32E1D022A409E957AD0E06AA /* ManageShiftsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F977ACACFDA5A55D10C1CE7 /* ManageShiftsView.swift */; };
+		395ECBE1B9F2D80048B7CCF3 /* ShiftPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C78128D3B9EB0321D9ED44 /* ShiftPickerSheet.swift */; };
+		39D36CD4C9D23EE7EAF21663 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C020B35BD35DED0033D66D0 /* RootTabView.swift */; };
+		5BB6A085F78712091C86EE9B /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50F67232C95E9E9A6C42027A /* CalendarView.swift */; };
+		5BBB1BB9B26FF83FEDDA2D40 /* ShiftTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85073244DE3CA0F7540CEF38 /* ShiftTrackerApp.swift */; };
+		6DE91031DCECFB392F0D8E7E /* DutyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA846D6070EEE63A6C76543 /* DutyStore.swift */; };
+		82B4C67EDE362D43C6DCDC26 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A3DE08D49FCA00DB1B79B08 /* GalleryView.swift */; };
+		907B6D823685717D44ED830D /* ShiftType.swift in Sources */ = {isa = PBXBuildFile; fileRef = C203DBFB4EA0BD3CBDDA8085 /* ShiftType.swift */; };
+		9F5167908C62DE9C699A7268 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85CD5B82B29C4A2972184480 /* Components.swift */; };
+		ADFF6EBB94E94D57D34B2EAA /* GalleryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1898816DA55F4FF68D640C63 /* GalleryStore.swift */; };
+		AFE0E52A06E4962B44AB5434 /* ShiftStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C2D23671D4CE6FF0B007A1 /* ShiftStore.swift */; };
+		AFFC6C4EDBD6B9AE03564161 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F270692B38A44A21D391E9D /* DocumentPicker.swift */; };
+		B00E9CA1CC93F677D16A8774 /* AttachmentPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00BCA1DB40E9639235D8AEF /* AttachmentPreview.swift */; };
+		BE6E9256C5E50037F6029C76 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04369129D2F865DA4A418BF /* NotificationManager.swift */; };
+		CD6412A6E0976B8B6D5396CA /* Attachment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140F287482A6B2AAE423F5C5 /* Attachment.swift */; };
+		D163C9370DDA3B2D29991AA3 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5785020DD086EB119924D829 /* SplashView.swift */; };
+		E32427E6F32056842710B760 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF913A24463C8B0EA06C77F /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		140F287482A6B2AAE423F5C5 /* Attachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachment.swift; sourceTree = "<group>"; };
+		1898816DA55F4FF68D640C63 /* GalleryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryStore.swift; sourceTree = "<group>"; };
+		3C020B35BD35DED0033D66D0 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		3EA846D6070EEE63A6C76543 /* DutyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DutyStore.swift; sourceTree = "<group>"; };
+		4F270692B38A44A21D391E9D /* DocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+		50F67232C95E9E9A6C42027A /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		5785020DD086EB119924D829 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		64C78128D3B9EB0321D9ED44 /* ShiftPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftPickerSheet.swift; sourceTree = "<group>"; };
+		6F977ACACFDA5A55D10C1CE7 /* ManageShiftsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageShiftsView.swift; sourceTree = "<group>"; };
+		7A3DE08D49FCA00DB1B79B08 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		85073244DE3CA0F7540CEF38 /* ShiftTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftTrackerApp.swift; sourceTree = "<group>"; };
+		85CD5B82B29C4A2972184480 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		BFF913A24463C8B0EA06C77F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C203DBFB4EA0BD3CBDDA8085 /* ShiftType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftType.swift; sourceTree = "<group>"; };
+		C611E12CDA8D6794FF4D1D8C /* ShiftTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ShiftTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D00317BA9A8FF5498598D203 /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
+		D00BCA1DB40E9639235D8AEF /* AttachmentPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentPreview.swift; sourceTree = "<group>"; };
+		E5E648E3ABB6EC127DE3C4EC /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		E7C2D23671D4CE6FF0B007A1 /* ShiftStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftStore.swift; sourceTree = "<group>"; };
+		F04369129D2F865DA4A418BF /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		FE93C8AA6F1E074607CE0EAE /* ShiftTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShiftTracker.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04EEE9ED2541888D50BBEF7E /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				85CD5B82B29C4A2972184480 /* Components.swift */,
+				BFF913A24463C8B0EA06C77F /* Theme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		48CCF22F19D031D0237AAACD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				140F287482A6B2AAE423F5C5 /* Attachment.swift */,
+				C203DBFB4EA0BD3CBDDA8085 /* ShiftType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8A930010D041984DC27FE097 = {
+			isa = PBXGroup;
+			children = (
+				D00317BA9A8FF5498598D203 /* Media.xcassets */,
+				8CC850E7FAF79BF82B0518DE /* ShiftTracker */,
+				BEB09858AE8D03468B893668 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8CC850E7FAF79BF82B0518DE /* ShiftTracker */ = {
+			isa = PBXGroup;
+			children = (
+				FE93C8AA6F1E074607CE0EAE /* ShiftTracker.entitlements */,
+				85073244DE3CA0F7540CEF38 /* ShiftTrackerApp.swift */,
+				48CCF22F19D031D0237AAACD /* Models */,
+				9A4F1545C55991EC63CE7C02 /* Stores */,
+				04EEE9ED2541888D50BBEF7E /* Support */,
+				C8DC5C1A02CEB545F382E673 /* Views */,
+			);
+			path = ShiftTracker;
+			sourceTree = "<group>";
+		};
+		9A4F1545C55991EC63CE7C02 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				3EA846D6070EEE63A6C76543 /* DutyStore.swift */,
+				1898816DA55F4FF68D640C63 /* GalleryStore.swift */,
+				F04369129D2F865DA4A418BF /* NotificationManager.swift */,
+				E7C2D23671D4CE6FF0B007A1 /* ShiftStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		BEB09858AE8D03468B893668 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C611E12CDA8D6794FF4D1D8C /* ShiftTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C8DC5C1A02CEB545F382E673 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D00BCA1DB40E9639235D8AEF /* AttachmentPreview.swift */,
+				50F67232C95E9E9A6C42027A /* CalendarView.swift */,
+				4F270692B38A44A21D391E9D /* DocumentPicker.swift */,
+				7A3DE08D49FCA00DB1B79B08 /* GalleryView.swift */,
+				6F977ACACFDA5A55D10C1CE7 /* ManageShiftsView.swift */,
+				3C020B35BD35DED0033D66D0 /* RootTabView.swift */,
+				64C78128D3B9EB0321D9ED44 /* ShiftPickerSheet.swift */,
+				5785020DD086EB119924D829 /* SplashView.swift */,
+				E5E648E3ABB6EC127DE3C4EC /* SummaryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1EE2489954CA43281D46BC8F /* ShiftTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A2378A61627B405CD8D6599 /* Build configuration list for PBXNativeTarget "ShiftTracker" */;
+			buildPhases = (
+				70EE806167847A0BF10BF421 /* Sources */,
+				4DEEA2814B2F41CAB96460E0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShiftTracker;
+			packageProductDependencies = (
+			);
+			productName = ShiftTracker;
+			productReference = C611E12CDA8D6794FF4D1D8C /* ShiftTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		957B905383D28DE18665A16D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1EE2489954CA43281D46BC8F = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = AB08C6C685C1B9A5F30BD095 /* Build configuration list for PBXProject "ShiftTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8A930010D041984DC27FE097;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BEB09858AE8D03468B893668 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1EE2489954CA43281D46BC8F /* ShiftTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4DEEA2814B2F41CAB96460E0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F1E77F5B2FEC6D205A9CDBB /* Media.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		70EE806167847A0BF10BF421 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD6412A6E0976B8B6D5396CA /* Attachment.swift in Sources */,
+				B00E9CA1CC93F677D16A8774 /* AttachmentPreview.swift in Sources */,
+				5BB6A085F78712091C86EE9B /* CalendarView.swift in Sources */,
+				9F5167908C62DE9C699A7268 /* Components.swift in Sources */,
+				AFFC6C4EDBD6B9AE03564161 /* DocumentPicker.swift in Sources */,
+				6DE91031DCECFB392F0D8E7E /* DutyStore.swift in Sources */,
+				ADFF6EBB94E94D57D34B2EAA /* GalleryStore.swift in Sources */,
+				82B4C67EDE362D43C6DCDC26 /* GalleryView.swift in Sources */,
+				32E1D022A409E957AD0E06AA /* ManageShiftsView.swift in Sources */,
+				BE6E9256C5E50037F6029C76 /* NotificationManager.swift in Sources */,
+				39D36CD4C9D23EE7EAF21663 /* RootTabView.swift in Sources */,
+				395ECBE1B9F2D80048B7CCF3 /* ShiftPickerSheet.swift in Sources */,
+				AFE0E52A06E4962B44AB5434 /* ShiftStore.swift in Sources */,
+				5BBB1BB9B26FF83FEDDA2D40 /* ShiftTrackerApp.swift in Sources */,
+				907B6D823685717D44ED830D /* ShiftType.swift in Sources */,
+				D163C9370DDA3B2D29991AA3 /* SplashView.swift in Sources */,
+				1EBCA232C17715E01126BCBA /* SummaryView.swift in Sources */,
+				E32427E6F32056842710B760 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		30782751FEE8192F366818B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shift Tracker";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dl.dutyroster;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BAAF3F44568AC7AD64FF9857 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E13816C47997DDE3A09C160B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ED767756593DDEDCC0C0DF19 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Shift Tracker";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dl.dutyroster;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A2378A61627B405CD8D6599 /* Build configuration list for PBXNativeTarget "ShiftTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED767756593DDEDCC0C0DF19 /* Debug */,
+				30782751FEE8192F366818B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB08C6C685C1B9A5F30BD095 /* Build configuration list for PBXProject "ShiftTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BAAF3F44568AC7AD64FF9857 /* Debug */,
+				E13816C47997DDE3A09C160B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 957B905383D28DE18665A16D /* Project object */;
+}
